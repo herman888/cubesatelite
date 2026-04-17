@@ -1,0 +1,5 @@
+# This folder mixes local school/personal files with the cubesatelite log.
+# Ignore common large / sensitive types at repo root only (subfolders still track normally).
+/*.pdf
+/*.pptx
+/*.mov
